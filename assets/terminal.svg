@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">ziwenze — research and engineering</title>
+  <desc id="desc">Terminal-style profile banner. Multi-Agent Systems, Agent RL, and Generative Recommendation.</desc>
+  <rect x="1" y="1" width="958" height="258" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 49H959" stroke="#30363d"/>
+  <circle cx="26" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="48" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="70" cy="25" r="6" fill="#28c840"/>
+  <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace">
+    <text x="480" y="30" text-anchor="middle" font-size="13" fill="#8b949e">ziwenze@hit: ~</text>
+    <text x="34" y="96" font-size="18" fill="#7ee787">$ whoami</text>
+    <text x="34" y="143" font-size="34" font-weight="700" fill="#f0f6fc">ziwenze</text>
+    <text x="34" y="184" font-size="16" fill="#c9d1d9">Multi-Agent Systems / Agent RL / Generative Recommendation</text>
+    <text x="34" y="223" font-size="14" fill="#8b949e">Research ideas. Working systems.</text>
+    <rect x="319" y="210" width="8" height="16" fill="#7ee787"/>
+  </g>
+</svg>
