@@ -1,44 +1,30 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0f172a&height=180&section=header&text=zizi&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=%E6%99%BA%E8%83%BD%E4%BD%93%E7%B3%BB%E7%BB%9F%20%2F%20%E7%94%9F%E6%88%90%E5%BC%8F%E6%90%9C%E7%B4%A2%E4%B8%8E%E6%8E%A8%E8%8D%90&descAlignY=66&descSize=14&descColor=cbd5e1" alt="zizi" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/terminal.svg" alt="ziwenze — Multi-Agent Systems, Agent RL, and Generative Recommendation" width="100%">
+</p>
 
-<div align="center">
-  <a href="https://github.com/ziwenze">GitHub</a>
-  &nbsp;&nbsp;/&nbsp;&nbsp;
-  <a href="https://ziwenze.github.io">个人网站</a>
-</div>
+# ziwenze
 
-<br />
+`HIT CS M.S. · Year 3` · [ITNLP Lab](https://insun.hit.edu.cn/)
 
-专注于构建实用的智能体系统。
+```txt
+ziwenze@hit:~$ ./profile --status
 
-目前就读于**哈尔滨工业大学计算机科学与技术专业硕士**，此前毕业于**大连理工大学软件工程专业**。
+school    Harbin Institute of Technology
+degree    M.S. in Computer Science, Year 3
+lab       ITNLP
+focus     Multi-Agent Systems / Agent RL / Generative Recommendation (GR)
+```
 
-目前关注**智能体原生应用**与**大模型推荐系统**。
+## Research Interests
 
+- **Multi-Agent Systems** — coordination, reasoning, and interaction among agents.
+- **Agent RL** — reinforcement learning for agent decision-making.
+- **Generative Recommendation (GR)** — generative approaches to recommendation.
 
-## GitHub 概览
+## Building
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ziwenze&show_icons=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=ffffff&text_color=cbd5e1&icon_color=94a3b8" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=ziwenze&show_icons=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=0f172a&text_color=475569&icon_color=334155" alt="GitHub 统计" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ziwenze&layout=compact&hide_border=true&langs_count=6&bg_color=00000000&title_color=ffffff&text_color=cbd5e1" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziwenze&layout=compact&hide_border=true&langs_count=6&bg_color=00000000&title_color=0f172a&text_color=475569" alt="主要语言" />
-  </picture>
-</div>
+- [**Oh-My-Hongguo**](https://github.com/ziwenze/oh-my-hongguo) — A desktop client for Hongguo short dramas on Windows and macOS, built with Electron and React. Supports picture-in-picture playback and playback resume.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ziwenze&theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ziwenze&theme=github" alt="贡献图" width="96%" />
-  </picture>
-</div>
+## Contact
 
-<br />
-
-<div align="center">
-  <sub>安静构建，持续交付有用的东西。</sub>
-</div>
+[ziwenze@qq.com](mailto:ziwenze@qq.com)
