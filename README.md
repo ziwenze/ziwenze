@@ -1,30 +1,21 @@
-<p align="center">
-  <img src="./assets/terminal.svg" alt="ziwenze — Multi-Agent Systems, Agent RL, and Generative Recommendation" width="100%">
-</p>
+`ziwenze@hit:~$ whoami`
 
-# ziwenze
+I’m a third-year master’s student in the [ITNLP Lab](https://insun.hit.edu.cn/) at Harbin Institute of Technology. I study how AI agents reason together. If a source turns out to be unreliable, which conclusions still hold?
 
-`HIT CS M.S. · Year 3` · [ITNLP Lab](https://insun.hit.edu.cn/)
+## Selected projects
 
-```txt
-ziwenze@hit:~$ ./profile --status
+**[Oh-My-Hongguo](https://github.com/ziwenze/oh-my-hongguo)** · Electron + React · [Releases](https://github.com/ziwenze/oh-my-hongguo/releases)
 
-school    Harbin Institute of Technology
-degree    M.S. in Computer Science, Year 3
-lab       ITNLP
-focus     Multi-Agent Systems / Agent RL / Generative Recommendation (GR)
-```
+A desktop player for Hongguo short dramas on Windows and macOS. Switch to picture-in-picture and keep watching from the same spot.  
+[Can the old window still overwrite your playback position?](https://github.com/ziwenze/oh-my-hongguo/blob/d1ac66422fa53ef48a038f8fbe7cc478f9d81cfe/tests/playbackCoordinator.test.mjs#L147-L163)
 
-## Research Interests
+**[nanoUno](https://github.com/ziwenze/nanoUno)** · Python + Tkinter · [Releases](https://github.com/ziwenze/nanoUno/releases)
 
-- **Multi-Agent Systems** — coordination, reasoning, and interaction among agents.
-- **Agent RL** — reinforcement learning for agent decision-making.
-- **Generative Recommendation (GR)** — generative approaches to recommendation.
+Play UNO offline against one to five computer opponents.  
+[What happens when you play Reverse with only two players?](https://github.com/ziwenze/nanoUno/blob/880f64dc1557d504874ec7733a0fc8a83ee06254/uno_game/engine.py#L366-L375)
 
-## Building
+---
 
-- [**Oh-My-Hongguo**](https://github.com/ziwenze/oh-my-hongguo) — A desktop client for Hongguo short dramas on Windows and macOS, built with Electron and React. Supports picture-in-picture playback and playback resume.
+I’m also interested in reinforcement learning for agents and generative recommendation.
 
-## Contact
-
-[ziwenze@qq.com](mailto:ziwenze@qq.com)
+[Personal site](https://ziwenze.github.io/) · [ziwenze@qq.com](mailto:ziwenze@qq.com)
